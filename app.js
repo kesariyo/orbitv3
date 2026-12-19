@@ -1,5 +1,5 @@
 // Isi dua nilai ini dari Supabase > Project Settings > API (anon/publishable key aman di frontend)
-const SB_URL = 'https://ISI-PROJECT-ID.supabase.co', SB_KEY = 'ISI-ANON-PUBLIC-KEY';
+const SB_URL = 'https://cnzyoiiayyjhnplacvmp.supabase.co', SB_KEY = 'sb_publishable_v7lKf51oPLernLVAtx34Bw_NctXVwwz';
 const sb = supabase.createClient(SB_URL, SB_KEY);
 const $ = s => document.querySelector(s), root = $('#root');
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
