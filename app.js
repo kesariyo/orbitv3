@@ -37,7 +37,7 @@ function dlg(title, fields, onOk) {
 /* ---------- Autentikasi ---------- */
 function loginView(err = '') {
   clearInterval(timer); me = null;
-  root.innerHTML = `<main class="login"><section class="hero"><div class="logos"><img src="assets/logo-osis.png" alt="Logo OSIS"><img src="assets/logo-sekolah.png" alt="Logo SMAN 2 Karawang"></div>
+  root.innerHTML = `<main class="login"><section class="hero"><div class="logos"><img src="logo-osis.png" alt="Logo OSIS"><img src="logo-sekolah.png" alt="Logo SMAN 2 Karawang"></div>
   <h1>ORBIT</h1><p>Program kerja, tugas, kas, dan surat OSIS SMAN 2 Karawang dalam satu tempat.</p></section>
   <form class="lf" id="lf"><h2>Masuk ke ORBIT</h2><label>Email<input name="email" type="email" required autocomplete="username"></label>
   <label>Kata sandi<input name="password" type="password" required autocomplete="current-password"></label>
@@ -61,7 +61,7 @@ async function enter(u) {
 
 function shell() {
   const vis = MENU.filter(m => !m[3] || m[3](me));
-  root.innerHTML = `<div class="shell"><aside><div class="brand"><img src="assets/logo-osis.png" alt="">ORBIT</div>
+  root.innerHTML = `<div class="shell"><aside><div class="brand"><img src="logo-osis.png" alt="">ORBIT</div>
   <nav>${vis.map(m => `<a href="#${m[0]}" data-r="${m[0]}"><i>${m[2]}</i>${m[1]}</a>`).join('')}</nav>
   <div class="me"><b>${esc(me.nama)}</b><span>${esc(me.jabatan)}${me.sekbid ? ', Sekbid ' + me.sekbid : ''}</span><button class="ghost" data-a="out">Keluar</button></div></aside>
   <div class="main"><header><h1 id="ttl"></h1><div class="bell"><button data-a="bell" aria-label="Notifikasi">🔔<em id="bc" hidden>0</em></button><div id="bl" class="pop" hidden></div></div></header><section id="view"></section></div></div>`;
